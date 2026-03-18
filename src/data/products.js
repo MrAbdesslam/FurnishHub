@@ -1,0 +1,100 @@
+export const products = [
+  {
+    id: 1,
+    name: "Wooden Sofa Chair",
+    category: "Chair",
+    price: 80,
+    originalPrice: 160,
+    discount: 50,
+    rating: 4.9,
+    image: "https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&h=800",
+    tag: "latest",
+    hasTimer: true,
+    timerEnd: new Date(Date.now() + 1000 * 60 * 60 * 24 * 5).toISOString(),
+    description: "Modern reception sofa with premium upholstery and ergonomic design."
+  },
+  {
+    id: 2,
+    name: "Circular Sofa Chair",
+    category: "Chair",
+    price: 108,
+    originalPrice: 120,
+    discount: 10,
+    rating: 5.0,
+    image: "https://images.pexels.com/photos/3757055/pexels-photo-3757055.jpeg?auto=compress&cs=tinysrgb&h=800",
+    tag: "best seller",
+    description: "Unique circular design for a cozy and stylish lounging experience."
+  },
+  {
+    id: 3,
+    name: "Wooden Nightstand",
+    category: "Table",
+    price: 54,
+    originalPrice: 60,
+    discount: 10,
+    rating: 4.8,
+    image: "https://images.pexels.com/photos/271649/pexels-photo-271649.jpeg?auto=compress&cs=tinysrgb&h=800",
+    tag: "latest",
+    description: "Minimalist nightstand with dual drawers and natural oak finish."
+  },
+  {
+    id: 4,
+    name: "Modern Bean Bag",
+    category: "Chair",
+    price: 72,
+    originalPrice: 90,
+    discount: 20,
+    rating: 4.7,
+    image: "https://images.pexels.com/photos/1090638/pexels-photo-1090638.jpeg?auto=compress&cs=tinysrgb&h=800",
+    tag: "featured",
+    description: "Premium comfort bean bag for modern living spaces."
+  },
+  {
+    id: 5,
+    name: "Scandinavian Pendant Light",
+    category: "Lighting",
+    price: 45,
+    originalPrice: 65,
+    discount: 30,
+    rating: 4.9,
+    image: "https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg?auto=compress&cs=tinysrgb&h=800",
+    tag: "featured",
+    description: "Elegant hanging lamp with a matte finish and warm glow."
+  },
+  {
+    id: 6,
+    name: "Velvet Armchair",
+    category: "Chair",
+    price: 210,
+    originalPrice: 250,
+    discount: 16,
+    rating: 4.9,
+    image: "https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&h=800",
+    tag: "best seller",
+    description: "Luxurious velvet armchair for a touch of class."
+  },
+  {
+    id: 7,
+    name: "Minimalist Desk Lamp",
+    category: "Lighting",
+    price: 35,
+    originalPrice: 50,
+    discount: 30,
+    rating: 4.6,
+    image: "https://images.pexels.com/photos/242827/pexels-photo-242827.jpeg?auto=compress&cs=tinysrgb&h=800",
+    tag: "latest",
+    description: "Adjustable desk lamp with energy-efficient LED."
+  },
+  {
+    id: 8,
+    name: "Classic Wooden Chair",
+    category: "Chair",
+    price: 65,
+    originalPrice: 80,
+    discount: 18,
+    rating: 4.8,
+    image: "https://images.pexels.com/photos/2092058/pexels-photo-2092058.jpeg?auto=compress&cs=tinysrgb&h=800",
+    tag: "best seller",
+    description: "Timeless wooden chair for dining and office use."
+  }
+];
